@@ -17,7 +17,6 @@ My interests lie at the intersection of **Artificial Intelligence, Machine Learn
 I enjoy building systems that combine **machine learning models with software infrastructure, perception, reasoning, and real-world interaction**.
 
 * 🎓 M.Tech in **Computational and Data Sciences @ IISc Bengaluru**
-* 🛠️ Mechanical Engineering background with a transition toward **AI/ML and software systems**
 * 🧠 Exploring **Generative AI, Multimodal AI, LLMs, Computer Vision, and Intelligent Agents**
 * ⚡ Interested in **Distributed Systems, ML Systems, Scientific Computing, and scalable AI infrastructure**
 * 🤖 Experience building **AI-powered robotic and perception systems**
