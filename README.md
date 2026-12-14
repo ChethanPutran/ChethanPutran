@@ -298,17 +298,6 @@ A broader catalogue of my work across **AI/ML, systems, computer vision, robotic
 
 ---
 
-## ⚙️ Mechanical / CAD / Engineering
-
-* [AutoCAD 2D Projects](https://github.com/ChethanPutran/AutoCAD-2D-Projects)
-* [CAD-CAM](https://github.com/ChethanPutran/CAD-CAM)
-* [Python for Mechanical Engineers](https://github.com/ChethanPutran/Python-For-Mechanical-Engineers)
-* [Solid](https://github.com/ChethanPutran/Solid)
-* [Intro to VBS Scripting](https://github.com/ChethanPutran/Intro-to-VBS-Scripting)
-* [Automatic Braking and Speed Control System](https://github.com/ChethanPutran/Automatic-Braking-and-Speed-Control-System-using-Deep-Neural-Network)
-
----
-
 ## 📱 Applications / Other Projects
 
 * [ChethanPutran Portfolio](https://github.com/ChethanPutran/ChethanPutran.github.io)
